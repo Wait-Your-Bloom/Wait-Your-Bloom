@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Wait Your Bloom — Learn, Build, Grow</title>
+<desc id="desc">A dark blue and forest green banner with a growing sprout, inspired by the journey of learning computer science.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a2c"/><stop offset="1" stop-color="#143d37"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#65d6ad" stop-opacity=".18"/><stop offset="1" stop-color="#65d6ad" stop-opacity="0"/></radialGradient>
+  <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#50b990"/><stop offset="1" stop-color="#c1efd3"/></linearGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#b1d5cd" stroke-opacity=".065"/></pattern>
+</defs>
+<rect width="1200" height="350" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="350" rx="24" fill="url(#grid)"/>
+<ellipse cx="935" cy="157" rx="245" ry="205" fill="url(#glow)"/>
+<g fill="none" stroke="#86bdab" stroke-opacity=".24" stroke-width="1.5">
+<circle cx="967" cy="173" r="125"/><circle cx="967" cy="173" r="146" stroke-dasharray="3 8"/>
+<path d="M807 173h320M967 13v320" stroke-dasharray="4 9"/>
+</g>
+<g fill="#a9ebca">
+<circle cx="827" cy="61" r="3" opacity=".55"/><circle cx="1084" cy="58" r="3" opacity=".55"/><circle cx="1110" cy="227" r="3" opacity=".55"/><circle cx="829" cy="271" r="2" opacity=".55"/><circle cx="931" cy="43" r="2" opacity=".55"/><circle cx="1145" cy="142" r="2" opacity=".55"/><circle cx="864" cy="114" r="2" opacity=".55"/><circle cx="1041" cy="104" r="2" opacity=".55"/><circle cx="1030" cy="292" r="3" opacity=".55"/><circle cx="876" cy="205" r="2" opacity=".55"/><circle cx="1170" cy="308" r="2" opacity=".55"/><circle cx="714" cy="47" r="2" opacity=".55"/><circle cx="667" cy="290" r="2" opacity=".55"/><circle cx="55" cy="305" r="2" opacity=".55"/>
+</g>
+<g stroke="#91dbb5" stroke-width="5" fill="none" stroke-linecap="round"><path d="M966 268C959 227 967 178 971 119"/><path d="M968 200C952 174 931 159 905 148"/><path d="M970 168C987 143 1010 126 1035 116"/></g>
+<g fill="url(#leaf)"><path d="M958 185C909 190 877 153 868 113C914 117 943 137 958 185Z"/><path d="M978 160C977 115 1011 88 1060 80C1051 126 1023 155 978 160Z"/><path d="M971 132C947 98 951 65 974 42C996 70 996 102 971 132Z"/></g>
+<g fill="none" stroke="#b6efca" stroke-opacity=".7" stroke-width="1.5"><path d="M879 123 Q928 145 952 179"/><path d="M1049 89 Q1003 123 982 152"/><path d="M974 53V122"/></g>
+<path d="M882 267Q965 292 1051 267" fill="none" stroke="#a6d6c3" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="72" y="70" font-size="17" letter-spacing="5" font-weight="600" fill="#9bdcbf">THE JOURNEY OF LEARNING</text>
+<text x="70" y="150" font-size="61" font-weight="700" fill="#f1f8f5">Wait Your Bloom.</text>
+<text x="72" y="194" font-size="24" letter-spacing="3" font-weight="500" fill="#b9e6d0">LEARN  /  BUILD  /  GROW</text>
+<path d="M72 218H608" stroke="#86d0b2" stroke-opacity=".35"/>
+<text x="73" y="254" font-size="21" fill="#cfdfdb">Every line of code is a seed.</text>
+<text x="73" y="289" font-family="monospace" font-size="15" fill="#9dbeb7">&gt; keep learning_</text>
+</g>
+</svg>
